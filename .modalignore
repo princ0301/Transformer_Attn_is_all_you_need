@@ -1,0 +1,8 @@
+runs/
+artifacts/
+*.tfevents*
+*.ckpt
+*.bin
+__pycache__/
+opus_books_weights
+venv
